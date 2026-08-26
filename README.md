@@ -29,7 +29,7 @@ Dabei bewege ich mich am liebsten an der Schnittstelle zwischen hardwarenaher Pr
 * **Highlights:** Blackbox-Analyse proprietärer Interprozesskommunikation (IPC) mittels System-Call-Tracing (`strace`). Entwicklung maßgeschneiderter C++ Parser, um die interne State Machine des Systems zu kapern und ereignisbasiert eigene Audio-Pipelines zu injizieren.
 
 #### 4. Hardware Integration & IoT Middleware (Python / KiCad)
-[**Alarm2Coffee**](https://github.com/IamDiesel/Alarm2Coffee)
+[**Alarm2Coffee**](https://github.com/IamDiesel/Alarm2Coffee) | [**Coffee_2026**](https://github.com/IamDiesel/Coffee_2026) 
 * **Was es ist:** Eine physische Man-in-the-Middle-Hardwarelösung, um ein geschlossenes, konventionelles Haushaltsgerät vollständig in ein automatisiertes Ökosystem zu integrieren.
 * **Highlights:** Vollständiges Schaltungs- und Platinendesign (KiCad PCB) zur Signalinterzeption auf Hardware-Ebene, gekoppelt mit einer ereignisgesteuerten Python-Middleware zur IoT-Anbindung via MQTT.
 
