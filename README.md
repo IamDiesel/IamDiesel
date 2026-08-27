@@ -38,10 +38,15 @@ Dabei bewege ich mich am liebsten an der Schnittstelle zwischen hardwarenaher Pr
 * **Was es ist:** Modifikation der Texas Instruments DSP-Firmware und Entwicklung einer Python-Datenpipeline als Fundament für ein IEEE-Forschungsprojekt.
 * **Highlights:** Tiefer Eingriff in den C-Code des digitalen Signalprozessors zur erweiterten Rohdatenextraktion (Export der Doppler-Matrix) sowie hardwarenahes Bugfixing (Cosinus-Berechnung) und Rekonfiguration. Die extrahierten Daten wurden über eine maßgeschneiderte Python-Pipeline für das Training von Convolutional Neural Networks (CNNs).
 
-#### 6. Mobile Security & ARM64 Reverse Engineering (Flutter/BoringSSL)
-[**Kippy App Patcher**](https://github.com/IamDiesel/Android-RE-Patching-Framework/)
-* **Was es ist:** Reverse Engineering einer proprietären Flutter-App zur Freilegung einer geschlossenen IoT-API, die als Basis für eine spätere Home Assistant Integration diente.
-* **Highlights:** Statische Analyse und Modifikation von ARM64-Assembler-Code in einer statisch gelinkten BoringSSL-Bibliothek (Ghidra), um SSL-Pinning auf Betriebssystemebene auszuhebeln. Entwicklung eines eigenen Python-Frameworks (Tkinter) zur massiven Beschleunigung des iterativen Patch-, Signatur- und Flash-Zyklus inklusive automatisiertem Log-Parsing (Logcat).
+#### 6. Mobile Security & Android Reverse Engineering Framework**
+[**Android-RE-Patching-Framework**](https://github.com/IamDiesel/Android-RE-Patching-Framework/)
+* **Was es ist:** Ein umfassendes Python-basiertes Automatisierungs-Framework für das iterative Reverse Engineering von Android-Anwendungen (Flutter/Dart AOT & Java/Kotlin). Es überbrückt die Lücke zwischen statischer Analyse und dynamischer Instrumentierung und diente ursprünglich der Freilegung einer IoT-API für Home Assistant.
+* **Highlights:**
+  * **Workflow-Automatisierung:** Massive Beschleunigung des iterativen RE-Zyklus durch vollständige Automatisierung von ADB-Extraction, Split-APK Merging, Re-Packaging, Signatur, Flashing und Logcat-Parsing.
+  * **Statische Analyse & Smali Studio:** Entwicklung einer integrierten In-Memory IDE (Tkinter) mit blitzschneller Suchmaschine, XREF-/Call-Graph-Auflösung und Code-Injection zur direkten Manipulation von Java/Kotlin-Decompilaten.
+  * **Advanced Patch Management:** Dynamisches Hex-Patching von ARM64-Assembler-Code in statisch gelinkten Bibliotheken (z. B. BoringSSL) sowie ein intelligentes Fuzzy-Matching-System zur automatischen Anpassung von Smali-Patches bei App-Updates.
+  * **Dynamische Analyse (DAST):** Implementierung eines "API Inspectors" auf Basis von MitM-Proxy mit VPN-Routing-Bypass für Flutter-Apps, On-the-fly Traffic-Manipulation und dynamischer Datenextraktion.
+
 
 #### 7. Enterprise-Grade API Integration & CI/CD (Python)
 [**Kippy Home Assistant Integration**](https://github.com/IamDiesel/kippy-homeassistant-lola)
@@ -100,10 +105,15 @@ My sweet spot is the intersection of low-level programming (sensors, PCBs, micro
 * **What it is:** Modification of Texas Instruments DSP firmware and development of a Python data pipeline as the foundation for an IEEE research project.
 * **Highlights:** Deep modification of the digital signal processor's C code for advanced raw data extraction (Doppler matrix export), alongside hardware-level bug fixing (cosine calculation) and reconfiguration. The extracted data was processed via a custom Python pipeline to train Convolutional Neural Networks (CNNs).
 
-#### 6. Mobile Security & ARM64 Reverse Engineering (Flutter/BoringSSL)
-[**Kippy App Patcher**](https://github.com/IamDiesel/Android-RE-Patching-Framework/)
-* **What it is:** Reverse engineering of a proprietary Flutter app to expose a closed IoT API, serving as the basis for a subsequent Home Assistant integration.
-* **Highlights:** Static analysis and modification of ARM64 assembly within a statically linked BoringSSL library (Ghidra) to bypass OS-level SSL pinning. Developed a custom Python framework (Tkinter) to massively accelerate the iterative patch, sign, and flash cycle, including automated log parsing (Logcat).
+#### 6. Mobile Security & Android Reverse Engineering Framework**
+
+[**Android-RE-Patching-Framework**](https://github.com/IamDiesel/Android-RE-Patching-Framework/)
+* **What it is:** A comprehensive Python-based automation framework for the iterative reverse engineering of Android applications (Flutter/Dart AOT & Java/Kotlin). It bridges the gap between static analysis and dynamic instrumentation, originally developed to expose a closed IoT API for a Home Assistant integration.
+* **Highlights:**
+  * **Workflow Automation:** Massive acceleration of the iterative RE cycle through fully automated ADB extraction, split-APK merging, repacking, signing, flashing, and logcat parsing.
+  * **Static Analysis & Smali Studio:** Development of an integrated in-memory IDE (Tkinter) featuring a lightning-fast search engine, XREF/call-graph resolution, and code injection for direct manipulation of Java/Kotlin decompilates.
+  * **Advanced Patch Management:** Dynamic hex patching of ARM64 assembly code in statically linked libraries (e.g., BoringSSL), alongside an intelligent fuzzy-matching system to automatically adapt Smali patches across app updates.
+  * **Dynamic Analysis (DAST):** Implementation of an "API Inspector" powered by MitM-Proxy, featuring a VPN routing bypass for Flutter apps, on-the-fly traffic manipulation, and dynamic data extraction.
 
 #### 7. Enterprise-Grade API Integration & CI/CD (Python)
 [**Kippy Home Assistant Integration**](https://github.com/IamDiesel/kippy-homeassistant-lola)
