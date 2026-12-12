@@ -52,6 +52,14 @@ useful on top, from firmware to Android apps. Always on my own devices, with my 
 - [**DUAL_RADAR_TI_AWR1642**](https://github.com/IamDiesel/DUAL_RADAR_TI_AWR1642): modified
   TI radar DSP firmware and data pipeline (joint university project).
 
+### Local AI & applications
+
+- [**swipefile**](https://github.com/IamDiesel/swipefile): local-first second brain for household
+  paperwork, payments and to-dos. Local LLMs read letters, mail and bank statements and prepare
+  one card per item, and a swipe decides what happens. Rules per data category keep sensitive
+  documents on the machine, and an MCP server gives Claude access only to what I release.
+  Python/FastAPI, PostgreSQL with pgvector, Paperless-ngx, CI with flow and browser tests.
+
 ### How I work with AI
 
 I use Claude as a coding agent every day. I set architecture, constraints and tests,
@@ -84,6 +92,8 @@ Projektleiter ADAS-Projekte; das hat mit diesen Repositories nichts zu tun.
 - **Embedded und IoT:** Smart-Home-Betriebssystem LeLa OS auf dem ESP32-P4, gehärtet gegen Treiber- und Hardwarefehler (Lela), BLE-Indoor-Ortung
   mit Partikel- und Kalman-Filter (bluecat_26), Home-Assistant-Integration mit Tests und CI
   (kippy-homeassistant-lola).
+- **Lokale KI und Anwendungen:** Second Brain für Haushaltspost, Zahlungen und Aufgaben mit lokalen
+  Sprachmodellen, Wisch-Bedienung und freigabegesteuertem Claude-Zugang über MCP (swipefile).
 - **Arbeitsweise mit KI:** Ich gebe Architektur, Randbedingungen und Tests vor, der Agent
   schreibt und refaktoriert, ich prüfe jede Änderung. Aktionen mit Nebenwirkungen brauchen
   meine Freigabe.
