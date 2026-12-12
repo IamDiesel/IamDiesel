@@ -34,8 +34,11 @@ useful on top, from firmware to Android apps. Always on my own devices, with my 
 
 ### Embedded & IoT
 
-- [**Lela**](https://github.com/IamDiesel/Lela): Lela OS 2, a FreeRTOS/LVGL smart-home OS on
-  the ESP32-P4, with a [BLE coprocessor](https://github.com/IamDiesel/T-Dongle-S3-bt-coprocessor)
+- [**LeLa OS**](https://github.com/IamDiesel/Lela): smart-home OS for the M5Stack Tab5 (ESP32-P4)
+  on FreeRTOS and LVGL, with a native Home Assistant dashboard, a baby monitor with two-way audio
+  and BLE sensors. Hardened against driver and silicon faults (stall guard for the second core,
+  PPA and I2S hangs, corrupt JPEG headers), with host tests under ASan and UBSan. Comes with a
+  [BLE coprocessor](https://github.com/IamDiesel/T-Dongle-S3-bt-coprocessor)
   and a [sensor-mat gateway](https://github.com/IamDiesel/catmat_gateway).
 - [**bluecat_26**](https://github.com/IamDiesel/bluecat_26): TriLola, BLE indoor tracking with
   a particle filter and an IMM Kalman filter, shipped as a Home Assistant add-on.
@@ -69,7 +72,7 @@ etwas Nützliches, von Firmware bis zur Android-App. Immer auf eigenen Geräten 
   Gesundheits-App (librelinkup-ale-writeup), eigenes Android-RE-Framework mit abgesicherter
   KI-Agentensteuerung (refoundry), Android- und Wear-OS-App (GlucoBridge), Laufzeitanalyse
   eines Saugroboters (D9DobbySpeak), Hardware-Man-in-the-Middle an einer Kaffeemaschine (Coffee_2026).
-- **Embedded und IoT:** Smart-Home-Betriebssystem auf dem ESP32-P4 (Lela), BLE-Indoor-Ortung
+- **Embedded und IoT:** Smart-Home-Betriebssystem LeLa OS auf dem ESP32-P4, gehärtet gegen Treiber- und Hardwarefehler (Lela), BLE-Indoor-Ortung
   mit Partikel- und Kalman-Filter (bluecat_26), Home-Assistant-Integration mit Tests und CI
   (kippy-homeassistant-lola).
 - **Arbeitsweise mit KI:** Ich gebe Architektur, Randbedingungen und Tests vor, der Agent
