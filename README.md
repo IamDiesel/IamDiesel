@@ -37,7 +37,7 @@ useful on top, from firmware to Android apps. Always on my own devices, with my 
 - [**LeLa OS**](https://github.com/IamDiesel/Lela): smart-home OS for the M5Stack Tab5 (ESP32-P4)
   on FreeRTOS and LVGL, with a native Home Assistant dashboard, a baby monitor with two-way audio
   and BLE sensors. Hardened against driver and silicon faults (stall guard for the second core,
-  PPA and I2S hangs, corrupt JPEG headers), with host tests under ASan and UBSan. Comes with a
+  PPA and I2S hangs, corrupt JPEG headers) and covered by host tests. Comes with a
   [BLE coprocessor](https://github.com/IamDiesel/T-Dongle-S3-bt-coprocessor)
   and a [sensor-mat gateway](https://github.com/IamDiesel/catmat_gateway).
 - [**bluecat_26**](https://github.com/IamDiesel/bluecat_26): TriLola, BLE indoor tracking with
