@@ -54,11 +54,12 @@ useful on top, from firmware to Android apps. Always on my own devices, with my 
 
 ### Local AI & applications
 
-- [**swipefile**](https://github.com/IamDiesel/swipefile): local-first second brain for household
-  paperwork, payments and to-dos. Local LLMs read letters, mail and bank statements and prepare
-  one card per item, and a swipe decides what happens. Rules per data category keep sensitive
-  documents on the machine, and an MCP server gives Claude access only to what I release.
-  Python/FastAPI, PostgreSQL with pgvector, Paperless-ngx, CI with flow and browser tests.
+- [**swipefile**](https://github.com/IamDiesel/swipefile): Python/FastAPI web app for household
+  paperwork, built around local LLMs: scanned letters, e-mail and bank statements become cards
+  with a suggested action, handled with a single swipe. Tasks and deadlines, contract tracking,
+  calendar sync, Splitwise and a yearly tax folder. Privacy rules per document category, and an
+  MCP server that exposes only released data to Claude. PostgreSQL with pgvector, Paperless-ngx,
+  CI with API and browser tests.
 
 ### How I work with AI
 
